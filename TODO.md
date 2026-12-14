@@ -29,7 +29,7 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 1/ 6 |
+| 0. Préparation | 2/ 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -46,8 +46,12 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [x] | Dépôt Git créé et partagé avec l'enseignant |Stéphanie | Fait | |
+<<<<<<< HEAD
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |Biza | Fait | Pas de remarque juste copier coller|
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+=======
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | stephanie| fait| |
+>>>>>>> b13f391671da9341d620aa4bb82278c78e6d71fa
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Biza| Fait | Observation|
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |

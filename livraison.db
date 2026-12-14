@@ -1,54 +1,51 @@
-create database TpLivraison;
-CREATE TABLE livreur(
+CREATE DATABASE TpLivraison;
+USE TpLivraison;
+
+CREATE TABLE livreur (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom VARCHAR(100),
     telephone VARCHAR(100)
 );
-CREATE TABLE moto(
+
+CREATE TABLE moto (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-    marque VARCHAR(100),
+    marque VARCHAR(100)
 );
-CREATE TABLE depot(
+
+CREATE TABLE depot (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom VARCHAR(100),
-    adresse VARCHAR(100),
+    adresse VARCHAR(100)
 );
 
 CREATE TABLE zone (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom VARCHAR(100)
 );
-CREATE TABLE affectation_moto(
+
+CREATE TABLE affectation_moto (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     id_livreur INTEGER NOT NULL,
     id_moto INTEGER NOT NULL,
     date_affectation DATE NOT NULL,
-
-
     FOREIGN KEY (id_livreur) REFERENCES livreur(id),
     FOREIGN KEY (id_moto) REFERENCES moto(id),
-
     UNIQUE (id_livreur, date_affectation),
     UNIQUE (id_moto, date_affectation)
-
 );
+
 CREATE TABLE tournee (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
-
     id_livreur INTEGER NOT NULL,
     id_moto INTEGER NOT NULL,
     id_depot INTEGER NOT NULL,
     id_zone INTEGER NOT NULL,
-
     date_debut DATETIME NOT NULL,
     date_fin DATETIME,
-
-    recette REAL NOT NULL,
+    recette REAL NOT NULL,     
     carburant REAL NOT NULL,
-
     FOREIGN KEY (id_livreur) REFERENCES livreur(id),
     FOREIGN KEY (id_moto) REFERENCES moto(id),
     FOREIGN KEY (id_depot) REFERENCES depot(id),
     FOREIGN KEY (id_zone) REFERENCES zone(id)
 );
-/// recette(frais de livraison encaissée)

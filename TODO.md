@@ -52,7 +52,7 @@
 | [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | stephanie| fait| |
 >>>>>>> b13f391671da9341d620aa4bb82278c78e6d71fa
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Biza| Fait | Observation|
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [x] | Connexion à la base configurée et testée |Biza | Fait | Un peut perdue sur les chemins 'require __DIR__ .'|
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
 | [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
 

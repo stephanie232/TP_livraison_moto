@@ -29,8 +29,8 @@
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 5/ 6 |
-| 1. Conception de la base | / 8 |
+| 0. Préparation | 6/ 6 |
+| 1. Conception de la base | 8/ 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
 | 4. Requêtes : bénéfices et rentabilité | / 6 |
@@ -50,20 +50,20 @@
 | [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |Biza| Fait |Observation |
 | [x] | Connexion à la base configurée et testée |Biza | Fait | Un peut perdue sur les chemins 'require __DIR__ .'|
 | [x] | Répartition des tâches entre les deux membres du binôme |Biza et Stéphanie | Fait |Mizara tsara ny asa. |
-| [ ] | Lecture complète du sujet et liste des questions au besoin |Biza et Stéphanie | En cours | |
+| [x] | Lecture complète du sujet et liste des questions au besoin |Biza et Stéphanie | En cours | |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |Biza | Fait |Le système doit donc vérifier qu'aucune tournée n'est en cours avant d'autoriser un changement de moto. |
+| [x] | Modèle conceptuel de données (MCD) dessiné |Biza | Fait | |
+| [x] | Modèle logique de données (MLD) rédigé |Biza | Fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison |Stéphanie | Fait |C'est un peux complique de trouver les Les colonnes. |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) |Biza | Fait |Une petite précision concernant la contrainte UNIQUE (id_depot, id_zone). |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone |Stéphanie | Fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) |Biza | Fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) |Biza | Fait |C'est une peut compliquer le table avec le pourcentage |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 

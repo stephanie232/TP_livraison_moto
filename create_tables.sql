@@ -4,12 +4,15 @@ USE TpLivraison;
 CREATE TABLE livreur (
     id INTEGER PRIMARY KEY AUTO_INCREMENT,
     nom VARCHAR(100),
+    prenom VARCHAR(100),
     telephone VARCHAR(100)
 );
 
 CREATE TABLE moto (
-    id INTEGER PRIMARY KEY AUTO_INCREMENT,
-    marque VARCHAR(100)
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    immatriculation VARCHAR(20) NOT NULL UNIQUE,
+    marque VARCHAR(100),
+    modele VARCHAR(100)
 );
 
 CREATE TABLE depot (
